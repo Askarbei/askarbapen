@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-14-news-meta-shared-infrastructure",
+  "url": "/insights/2026-12-14-news-meta-shared-infrastructure.html",
+  "title": "Meta: чтобы больше зарабатывать на ИИ, нужно меньше его использовать",
+  "description": "Как сохранить экономию общей инфраструктуры и ограничить последствия отказа. Разбор сбоя Meta через независимые участки обслуживания.",
+  "date": "2026-12-15",
+  "rubric": "news",
+  "industry": "IT",
+  "read_min": "1,1"
+ },
+ {
   "slug": "2026-12-14-news-openai-kazakh-quality-cost",
   "url": "/insights/2026-12-14-news-openai-kazakh-quality-cost.html",
   "title": "OpenAI: как зарабатывать на адаптации продукта к новым рынкам",
